@@ -1,0 +1,8 @@
+{
+  "name": " Oracle - AI Chatbox",
+  "description": "A high-performance, multi-modal chat application powered by Gemini 3. Features real-time streaming, image analysis, and Google Search grounding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
